@@ -1,7 +1,7 @@
 ## Hi there, I'm Bishesh Kandel👋
 
 I'm a CS student at Wright State University currently in my sophomore year.
-I'm currently learning Java as a beginner and I'm also trying to dive into the depths of operating system. I'm also involved in a software testing class where I will soon learn how to find bugs in software systems.
+I'm currently learning Java as a beginner and I'm also trying to dive into the depths of operating system. I'm also involved in a software testing class where I will soon learn how to find bugs in software systems😜.
 <!--
 **bish17-code/bish17-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
